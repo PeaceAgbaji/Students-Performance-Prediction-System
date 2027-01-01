@@ -1,7 +1,7 @@
 # 🚀 Student Performance Prediction System
 
 ## Overview
-This project delivers a complete, full-stack, machine learning web application designed to predict a student's final grade. It demonstrates proficiency in applying an ML model (Regression) within a modern, integrated application architecture using **FastAPI** and **React/Vite**.
+This project is a full-stack, machine learning web application designed to predict a student's final grade. It demonstrates proficiency in applying an ML model (Regression) within a modern, integrated application architecture using **FastAPI** and **React/Vite**.
 
 The system's core innovation is handling a complex **41-feature model** while maintaining excellent user experience by only requiring **10 key inputs** from the user.
 
