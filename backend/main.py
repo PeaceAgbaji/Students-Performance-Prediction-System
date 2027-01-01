@@ -30,7 +30,7 @@ except Exception as e:
 
 
 # --- 2. Configure CORS ---
-# In production, you should ideally change "*" to your Vercel URL
+
 origins = ["*"] 
 
 app.add_middleware(
