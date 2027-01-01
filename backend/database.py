@@ -2,12 +2,11 @@
 import psycopg2
 from typing import Optional, Dict
 
-# --- IMPORTANT: FILL IN YOUR CREDENTIALS ---
+
 DB_HOST = "localhost"
 DB_NAME = "student_performance_db"
 DB_USER = "postgres"  # Common default user
-DB_PASS = "YOUR_PASSWORD" # <--- REPLACE THIS
-# ---------------------------------------------
+DB_PASS = "YOUR_PASSWORD" # <--- I WILL REPLACE THIS IF NEEDED# ---------------------------------------------
 
 def connect_db() -> Optional[psycopg2.extensions.connection]:
     """Establishes a connection to the PostgreSQL database."""
@@ -26,7 +25,7 @@ def log_prediction(data: Dict, prediction_score: float, category: str):
     if conn is None:
         return
 
-    # Using a subset of features for logging (you can expand this later)
+    # Using a subset of features for logging 
     query = """
     INSERT INTO predictions (
         grade_period1, grade_period2, study_time, absences, 
