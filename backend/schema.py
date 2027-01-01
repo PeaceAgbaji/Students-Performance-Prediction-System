@@ -1,7 +1,7 @@
 # backend/schema.py
 from pydantic import BaseModel
 
-# This list must contain ALL 41 features in the EXACT ORDER of your trained model.
+
 class StudentInput(BaseModel):
     # --- Original Numerical/Scaled Features (27 Features) ---
     gender: float
